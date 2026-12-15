@@ -1,0 +1,127 @@
+{
+  "data_source": "petfinder_adoption_table",
+  "n_rows": 14993,
+  "n_rescuers": 5595,
+  "shipped": {
+    "multi_logloss": 1.3560951657667277,
+    "accuracy_argmax": 0.3980524244647502,
+    "long_stay_auc": 0.7615090742580379,
+    "long_stay_brier": 0.1662646785310878,
+    "long_stay_ece": 0.01762696711047226,
+    "fast_adoption_auc": 0.686639805595953,
+    "expected_days_spearman": 0.39441721872967256,
+    "qwk": 0.3731205365016039,
+    "prior_logloss": 1.4653747758036493,
+    "mean_best_iter": 97.6
+  },
+  "fold_metrics": [
+    {
+      "multi_logloss": 1.3407749072096613,
+      "accuracy_argmax": 0.42914304768256084,
+      "long_stay_auc": 0.7985502220901238,
+      "long_stay_brier": 0.15157242105696925,
+      "long_stay_ece": 0.06424271069890172,
+      "fast_adoption_auc": 0.7050581438139397,
+      "expected_days_spearman": 0.39553889056920516,
+      "best_iter": 56
+    },
+    {
+      "multi_logloss": 1.3650247683270202,
+      "accuracy_argmax": 0.3977992664221407,
+      "long_stay_auc": 0.7237515628706165,
+      "long_stay_brier": 0.19413022078596484,
+      "long_stay_ece": 0.05980357933850889,
+      "fast_adoption_auc": 0.682519310778833,
+      "expected_days_spearman": 0.3708911037785573,
+      "best_iter": 94
+    },
+    {
+      "multi_logloss": 1.3584841077693957,
+      "accuracy_argmax": 0.3934644881627209,
+      "long_stay_auc": 0.7711385354918477,
+      "long_stay_brier": 0.15785939328515203,
+      "long_stay_ece": 0.022412356188470726,
+      "fast_adoption_auc": 0.6902926522377374,
+      "expected_days_spearman": 0.3840945884330922,
+      "best_iter": 85
+    },
+    {
+      "multi_logloss": 1.3521872708382057,
+      "accuracy_argmax": 0.37958639092728486,
+      "long_stay_auc": 0.7837051056373325,
+      "long_stay_brier": 0.15572530005704335,
+      "long_stay_ece": 0.026151000219320108,
+      "fast_adoption_auc": 0.6683357032207349,
+      "expected_days_spearman": 0.4094574341574081,
+      "best_iter": 94
+    },
+    {
+      "multi_logloss": 1.3640061094838842,
+      "accuracy_argmax": 0.39026017344896596,
+      "long_stay_auc": 0.7606760653516238,
+      "long_stay_brier": 0.17203446707686892,
+      "long_stay_ece": 0.029090429094200676,
+      "fast_adoption_auc": 0.6898122900612527,
+      "expected_days_spearman": 0.4139755481061422,
+      "best_iter": 159
+    }
+  ],
+  "ablations": {
+    "without_rescuer_listings": {
+      "multi_logloss": 1.3711639444969117,
+      "accuracy_argmax": 0.3905822717268058,
+      "long_stay_auc": 0.7459230812283832,
+      "long_stay_brier": 0.17008507347742774,
+      "long_stay_ece": 0.016681947239853643,
+      "fast_adoption_auc": 0.6816709425613107,
+      "expected_days_spearman": 0.3897634631785603,
+      "qwk": 0.3579891241616022,
+      "prior_logloss": 1.4653747758036493,
+      "mean_best_iter": 97.6
+    },
+    "plus_tfidf_1500_words": {
+      "multi_logloss": 1.3545857365534082,
+      "accuracy_argmax": 0.3980524244647502,
+      "long_stay_auc": 0.7642447568584735,
+      "long_stay_brier": 0.16633954573486473,
+      "long_stay_ece": 0.033209899623380994,
+      "fast_adoption_auc": 0.682935737281078,
+      "expected_days_spearman": 0.3919313230052318,
+      "qwk": 0.3361385915037135,
+      "prior_logloss": 1.4653747758036493,
+      "mean_best_iter": 75.4
+    },
+    "plus_tfidf_300_words_used_by_30plus_rescuers": {
+      "multi_logloss": 1.355860733832396,
+      "accuracy_argmax": 0.38771426665777364,
+      "long_stay_auc": 0.7649420517999105,
+      "long_stay_brier": 0.16618195025652885,
+      "long_stay_ece": 0.02708237551447543,
+      "fast_adoption_auc": 0.6848683919404357,
+      "expected_days_spearman": 0.39524369470817394,
+      "qwk": 0.3333959883180049,
+      "prior_logloss": 1.4653747758036493,
+      "mean_best_iter": 80.2
+    },
+    "leaky_random_kfold_same_features": {
+      "multi_logloss": 1.2879060142666356,
+      "accuracy_argmax": 0.4374041219235643,
+      "long_stay_auc": 0.8152938971828622,
+      "long_stay_brier": 0.15030871603542756,
+      "long_stay_ece": 0.01647149856905411,
+      "fast_adoption_auc": 0.7235605026662192,
+      "expected_days_spearman": 0.4620482386337582,
+      "qwk": 0.4414418054041396,
+      "prior_logloss": 1.4653747758036493,
+      "mean_best_iter": 194.4
+    }
+  },
+  "final_n_rounds": 107,
+  "qwk_thresholds": [
+    0.5219984081710349,
+    1.7807311597742408,
+    2.4441095990458206,
+    2.741585208069755
+  ],
+  "onnx_bytes": 948885
+}

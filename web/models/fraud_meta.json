@@ -1,0 +1,30 @@
+{
+ "features": [
+  "n_events",
+  "n_view",
+  "n_vote",
+  "n_share",
+  "n_caption",
+  "n_referral",
+  "points_raw",
+  "share_ratio",
+  "gap_median",
+  "gap_cv",
+  "gap_min",
+  "frac_gaps_lt2",
+  "dwell_mean",
+  "dwell_cv",
+  "night_frac",
+  "pet_diversity",
+  "top_pet_share",
+  "accounts_on_device",
+  "accounts_on_ip",
+  "account_age_days",
+  "caption_dup_ratio"
+ ],
+ "iso_center": 0.5319881056905212,
+ "iso_scale": 0.004028715530506126,
+ "threshold": 0.5,
+ "note": "p_anomaly = sigmoid((-score_samples - iso_center) / iso_scale); the ONNX IsolationForest outputs 'scores' = decision_function = score_samples - offset_, so -score_samples = -(scores + offset_).",
+ "iso_offset": -0.5
+}

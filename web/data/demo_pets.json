@@ -1,0 +1,1984 @@
+{
+ "note": "SYNTHETIC demo pets: attributes sampled from the PetFinder.my distribution, names/descriptions/shelters invented. Risk and goals are real model outputs.",
+ "shelters": [
+  {
+   "id": "s1",
+   "name": "Paws Haven (demo)",
+   "state": "Selangor"
+  },
+  {
+   "id": "s2",
+   "name": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur"
+  },
+  {
+   "id": "s3",
+   "name": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang"
+  },
+  {
+   "id": "s4",
+   "name": "Furever Friends Johor (demo)",
+   "state": "Johor"
+  },
+  {
+   "id": "s5",
+   "name": "Ipoh Strays Project (demo)",
+   "state": "Perak"
+  }
+ ],
+ "pets": [
+  {
+   "id": "demo000",
+   "Name": "Mochi",
+   "Type": 2.0,
+   "Age": 108.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 3.0,
+   "Dewormed": 3.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 10.0,
+   "VideoAmt": 0.0,
+   "Description": "Mochi is a playful and friendly with other pets cat. About 9 years old. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 266.0,
+   "Color1": 1.0,
+   "breed": "Domestic Short Hair",
+   "color": "Black",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.5239,
+   "expected_days": 79.2,
+   "risk_tier": "high",
+   "need_score": 59.0,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is unknown."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is unknown."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 79 days of care",
+     "amount_rm": 316.0,
+     "why": "The model expects about 79 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 155.0,
+   "goal_rm": 371.0
+  },
+  {
+   "id": "demo001",
+   "Name": "Kopi",
+   "Type": 1.0,
+   "Age": 24.0,
+   "Gender": 2.0,
+   "MaturitySize": 1.0,
+   "FurLength": 1.0,
+   "Vaccinated": 3.0,
+   "Dewormed": 3.0,
+   "Sterilized": 3.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 4.0,
+   "VideoAmt": 0.0,
+   "Description": "Kopi is a curious and calm dog. About 2 years old. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 152.0,
+   "Color1": 2.0,
+   "breed": "Miniature Pinscher",
+   "color": "Brown",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.2583,
+   "expected_days": 46.6,
+   "risk_tier": "medium",
+   "need_score": 56.5,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is unknown."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is unknown."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 47 days of care",
+     "amount_rm": 282.0,
+     "why": "The model expects about 47 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 236.0,
+   "goal_rm": 517.0
+  },
+  {
+   "id": "demo002",
+   "Name": "Bubbles",
+   "Type": 1.0,
+   "Age": 24.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 17.0,
+   "VideoAmt": 0.0,
+   "Description": "Bubbles is an affectionate and friendly with other pets dog. Rescued by Second Chance Rescue volunteers. About 2 years old. Vaccinated. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.5913,
+   "expected_days": 89.9,
+   "risk_tier": "high",
+   "need_score": 56.2,
+   "funding_goals": [
+    {
+     "id": "stay",
+     "title": "Sponsor 90 days of care",
+     "amount_rm": 540.0,
+     "why": "The model expects about 90 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 120.0,
+   "goal_rm": 540.0
+  },
+  {
+   "id": "demo003",
+   "Name": "Oreo",
+   "Type": 2.0,
+   "Age": 12.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 4.0,
+   "VideoAmt": 0.0,
+   "Description": "Oreo is a gentle and curious cat. About 1 year old. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 292.0,
+   "Color1": 2.0,
+   "breed": "Siamese",
+   "color": "Brown",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.3187,
+   "expected_days": 52.9,
+   "risk_tier": "medium",
+   "need_score": 56.8,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 53 days of care",
+     "amount_rm": 212.0,
+     "why": "The model expects about 53 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 191.0,
+   "goal_rm": 387.0
+  },
+  {
+   "id": "demo004",
+   "Name": "Milo",
+   "Type": 2.0,
+   "Age": 6.0,
+   "Gender": 3.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 0.0,
+   "Description": "Milo is an a little cheeky and energetic cat. 6 months old cat. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 266.0,
+   "Color1": 6.0,
+   "breed": "Domestic Short Hair",
+   "color": "Gray",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.4392,
+   "expected_days": 68.6,
+   "risk_tier": "high",
+   "need_score": 66.3,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 69 days of care",
+     "amount_rm": 276.0,
+     "why": "The model expects about 69 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 17.0,
+   "goal_rm": 451.0
+  },
+  {
+   "id": "demo005",
+   "Name": "Nasi",
+   "Type": 2.0,
+   "Age": 3.0,
+   "Gender": 3.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 3.0,
+   "VideoAmt": 0.0,
+   "Description": "Nasi is a curious and great with kids cat. 3 months old cat. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 266.0,
+   "Color1": 2.0,
+   "breed": "Domestic Short Hair",
+   "color": "Brown",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.2666,
+   "expected_days": 50.6,
+   "risk_tier": "medium",
+   "need_score": 51.4,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 51 days of care",
+     "amount_rm": 204.0,
+     "why": "The model expects about 51 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 172.0,
+   "goal_rm": 379.0
+  },
+  {
+   "id": "demo006",
+   "Name": "Tiger",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 12.0,
+   "VideoAmt": 0.0,
+   "Description": "Tiger is a calm and affectionate dog. 2 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.1567,
+   "expected_days": 48.7,
+   "risk_tier": "low",
+   "need_score": 36.3,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 49 days of care",
+     "amount_rm": 294.0,
+     "why": "The model expects about 49 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 221.0,
+   "goal_rm": 474.0
+  },
+  {
+   "id": "demo007",
+   "Name": "Snowy",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 100.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Snowy is a friendly with other pets and great with kids dog. Rescued by Second Chance Rescue volunteers. 2 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.4838,
+   "expected_days": 72.4,
+   "risk_tier": "high",
+   "need_score": 69.5,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 72 days of care",
+     "amount_rm": 432.0,
+     "why": "The model expects about 72 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 16.0,
+   "goal_rm": 612.0
+  },
+  {
+   "id": "demo008",
+   "Name": "Coco",
+   "Type": 1.0,
+   "Age": 36.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 3.0,
+   "Dewormed": 3.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 3.0,
+   "VideoAmt": 0.0,
+   "Description": "Coco is a shy at first and gentle dog. About 3 years old. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.6962,
+   "expected_days": 93.5,
+   "risk_tier": "high",
+   "need_score": 64.4,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is unknown."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is unknown."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 90 days of care",
+     "amount_rm": 540.0,
+     "why": "The model expects about 90 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 345.0,
+   "goal_rm": 595.0
+  },
+  {
+   "id": "demo009",
+   "Name": "Lucky",
+   "Type": 1.0,
+   "Age": 1.0,
+   "Gender": 2.0,
+   "MaturitySize": 1.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Lucky is a calm and affectionate dog. Rescued by Ipoh Strays Project volunteers. 1 month old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.3823,
+   "expected_days": 61.8,
+   "risk_tier": "medium",
+   "need_score": 68.1,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 62 days of care",
+     "amount_rm": 372.0,
+     "why": "The model expects about 62 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 171.0,
+   "goal_rm": 607.0
+  },
+  {
+   "id": "demo010",
+   "Name": "Boba",
+   "Type": 1.0,
+   "Age": 48.0,
+   "Gender": 3.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Boba is a curious and clever dog. Rescued by Paws Haven volunteers. About 4 years old. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.5406,
+   "expected_days": 81.2,
+   "risk_tier": "high",
+   "need_score": 72.2,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 81 days of care",
+     "amount_rm": 486.0,
+     "why": "The model expects about 81 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 91.0,
+   "goal_rm": 666.0
+  },
+  {
+   "id": "demo011",
+   "Name": "Pandan",
+   "Type": 1.0,
+   "Age": 3.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 3.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 200.0,
+   "PhotoAmt": 7.0,
+   "VideoAmt": 0.0,
+   "Description": "Pandan is a gentle and shy at first dog. Rescued by Kampung Kitties volunteers. 3 months old dog. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 218.0,
+   "Color1": 1.0,
+   "breed": "Terrier",
+   "color": "Black",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.0939,
+   "expected_days": 41.3,
+   "risk_tier": "low",
+   "need_score": 12.3,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 41 days of care",
+     "amount_rm": 246.0,
+     "why": "The model expects about 41 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 148.0,
+   "goal_rm": 296.0
+  },
+  {
+   "id": "demo012",
+   "Name": "Ginger",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 0.0,
+   "Description": "Ginger is a clever and shy at first dog. 2 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.1801,
+   "expected_days": 45.3,
+   "risk_tier": "low",
+   "need_score": 40.1,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 45 days of care",
+     "amount_rm": 270.0,
+     "why": "The model expects about 45 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 217.0,
+   "goal_rm": 450.0
+  },
+  {
+   "id": "demo013",
+   "Name": "Luna",
+   "Type": 2.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 1.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 4.0,
+   "VideoAmt": 0.0,
+   "Description": "Luna is a great with kids and cuddly cat. Rescued by Furever Friends Johor volunteers. 2 months old cat. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 266.0,
+   "Color1": 7.0,
+   "breed": "Domestic Short Hair",
+   "color": "White",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.0995,
+   "expected_days": 30.7,
+   "risk_tier": "low",
+   "need_score": 25.8,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 31 days of care",
+     "amount_rm": 124.0,
+     "why": "The model expects about 31 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 122.0,
+   "goal_rm": 299.0
+  },
+  {
+   "id": "demo014",
+   "Name": "Biscuit",
+   "Type": 1.0,
+   "Age": 4.0,
+   "Gender": 3.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Biscuit is an affectionate and gentle dog. Rescued by Ipoh Strays Project volunteers. 4 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.3644,
+   "expected_days": 66.6,
+   "risk_tier": "medium",
+   "need_score": 61.3,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 67 days of care",
+     "amount_rm": 402.0,
+     "why": "The model expects about 67 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 275.0,
+   "goal_rm": 582.0
+  },
+  {
+   "id": "demo015",
+   "Name": "Rambo",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 10.0,
+   "VideoAmt": 0.0,
+   "Description": "Rambo is a curious and friendly with other pets dog. 2 months old dog. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.0687,
+   "expected_days": 41.8,
+   "risk_tier": "low",
+   "need_score": 26.5,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 42 days of care",
+     "amount_rm": 252.0,
+     "why": "The model expects about 42 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 226.0,
+   "goal_rm": 482.0
+  },
+  {
+   "id": "demo016",
+   "Name": "Kaya",
+   "Type": 1.0,
+   "Age": 42.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 3.0,
+   "VideoAmt": 0.0,
+   "Description": "Kaya is a shy at first and energetic dog. Rescued by Kampung Kitties volunteers. About 3 years old. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 128.0,
+   "Color1": 2.0,
+   "breed": "Jack Russell Terrier",
+   "color": "Brown",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.3927,
+   "expected_days": 63.0,
+   "risk_tier": "high",
+   "need_score": 63.5,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 63 days of care",
+     "amount_rm": 378.0,
+     "why": "The model expects about 63 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 38.0,
+   "goal_rm": 558.0
+  },
+  {
+   "id": "demo017",
+   "Name": "Teh",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 0.0,
+   "Description": "Teh is a shy at first and energetic dog. Rescued by Second Chance Rescue volunteers. 2 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.106,
+   "expected_days": 39.8,
+   "risk_tier": "low",
+   "need_score": 27.4,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 40 days of care",
+     "amount_rm": 240.0,
+     "why": "The model expects about 40 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 142.0,
+   "goal_rm": 420.0
+  },
+  {
+   "id": "demo018",
+   "Name": "Peanut",
+   "Type": 1.0,
+   "Age": 3.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 2.0,
+   "VideoAmt": 0.0,
+   "Description": "Peanut is a playful and friendly with other pets dog. 3 months old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.4003,
+   "expected_days": 63.8,
+   "risk_tier": "high",
+   "need_score": 69.5,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 64 days of care",
+     "amount_rm": 384.0,
+     "why": "The model expects about 64 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 208.0,
+   "goal_rm": 619.0
+  },
+  {
+   "id": "demo019",
+   "Name": "Shadow",
+   "Type": 2.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 3.0,
+   "FurLength": 3.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Shadow is a friendly with other pets and shy at first cat. Rescued by Ipoh Strays Project volunteers. 2 months old cat. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 303.0,
+   "Color1": 1.0,
+   "breed": "Tortoiseshell",
+   "color": "Black",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.1395,
+   "expected_days": 30.3,
+   "risk_tier": "low",
+   "need_score": 32.7,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 30 days of care",
+     "amount_rm": 120.0,
+     "why": "The model expects about 30 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 77.0,
+   "goal_rm": 295.0
+  },
+  {
+   "id": "demo020",
+   "Name": "Durian",
+   "Type": 2.0,
+   "Age": 8.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 3.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 3.0,
+   "VideoAmt": 0.0,
+   "Description": "Durian is a curious and great with kids cat. 8 months old cat. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 266.0,
+   "Color1": 2.0,
+   "breed": "Domestic Short Hair",
+   "color": "Brown",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.2602,
+   "expected_days": 49.9,
+   "risk_tier": "medium",
+   "need_score": 45.2,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 50 days of care",
+     "amount_rm": 200.0,
+     "why": "The model expects about 50 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 45.0,
+   "goal_rm": 320.0
+  },
+  {
+   "id": "demo021",
+   "Name": "Sugar",
+   "Type": 1.0,
+   "Age": 1.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 0.0,
+   "Description": "Sugar is a friendly with other pets and calm dog. Rescued by Kampung Kitties volunteers. 1 month old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.2766,
+   "expected_days": 47.6,
+   "risk_tier": "medium",
+   "need_score": 58.5,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 48 days of care",
+     "amount_rm": 288.0,
+     "why": "The model expects about 48 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 92.0,
+   "goal_rm": 523.0
+  },
+  {
+   "id": "demo022",
+   "Name": "Bruno",
+   "Type": 2.0,
+   "Age": 1.0,
+   "Gender": 1.0,
+   "MaturitySize": 1.0,
+   "FurLength": 3.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 2.0,
+   "Fee": 88.0,
+   "PhotoAmt": 4.0,
+   "VideoAmt": 0.0,
+   "Description": "Bruno is an affectionate and calm cat. 1 month old cat. Dewormed. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 285.0,
+   "Color1": 5.0,
+   "breed": "Persian",
+   "color": "Cream",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.1084,
+   "expected_days": 29.3,
+   "risk_tier": "low",
+   "need_score": 38.9,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "vet_check",
+     "title": "Vet visit and treatment",
+     "amount_rm": 120.0,
+     "why": "Listed with an injury."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 29 days of care",
+     "amount_rm": 116.0,
+     "why": "The model expects about 29 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 162.0,
+   "goal_rm": 406.0
+  },
+  {
+   "id": "demo023",
+   "Name": "Cendol",
+   "Type": 2.0,
+   "Age": 6.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 3.0,
+   "Dewormed": 3.0,
+   "Sterilized": 3.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 2.0,
+   "VideoAmt": 0.0,
+   "Description": "Cendol is a calm and shy at first cat. 6 months old cat. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 265.0,
+   "Color1": 1.0,
+   "breed": "Domestic Medium Hair",
+   "color": "Black",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.4112,
+   "expected_days": 63.8,
+   "risk_tier": "high",
+   "need_score": 64.4,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is unknown."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is unknown."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 64 days of care",
+     "amount_rm": 256.0,
+     "why": "The model expects about 64 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 43.0,
+   "goal_rm": 431.0
+  },
+  {
+   "id": "demo024",
+   "Name": "Mango",
+   "Type": 2.0,
+   "Age": 12.0,
+   "Gender": 1.0,
+   "MaturitySize": 3.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 2.0,
+   "VideoAmt": 0.0,
+   "Description": "Mango is a playful and cuddly cat. About 1 year old. Vaccinated. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 266.0,
+   "Color1": 1.0,
+   "breed": "Domestic Short Hair",
+   "color": "Black",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.4944,
+   "expected_days": 74.5,
+   "risk_tier": "high",
+   "need_score": 52.0,
+   "funding_goals": [
+    {
+     "id": "stay",
+     "title": "Sponsor 75 days of care",
+     "amount_rm": 300.0,
+     "why": "The model expects about 75 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 83.0,
+   "goal_rm": 300.0
+  },
+  {
+   "id": "demo025",
+   "Name": "Pepper",
+   "Type": 1.0,
+   "Age": 6.0,
+   "Gender": 2.0,
+   "MaturitySize": 3.0,
+   "FurLength": 3.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 1.0,
+   "Description": "Pepper is a clever and playful dog. 6 months old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 109.0,
+   "Color1": 3.0,
+   "breed": "Golden Retriever",
+   "color": "Golden",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.0707,
+   "expected_days": 21.6,
+   "risk_tier": "low",
+   "need_score": 27.3,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 22 days of care",
+     "amount_rm": 132.0,
+     "why": "The model expects about 22 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 34.0,
+   "goal_rm": 367.0
+  },
+  {
+   "id": "demo026",
+   "Name": "Momo",
+   "Type": 1.0,
+   "Age": 13.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 0.0,
+   "Description": "Momo is a clever and energetic dog. Rescued by Kampung Kitties volunteers. About 1 year old. Vaccinated. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.6325,
+   "expected_days": 87.4,
+   "risk_tier": "high",
+   "need_score": 57.5,
+   "funding_goals": [
+    {
+     "id": "stay",
+     "title": "Sponsor 87 days of care",
+     "amount_rm": 522.0,
+     "why": "The model expects about 87 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 94.0,
+   "goal_rm": 522.0
+  },
+  {
+   "id": "demo027",
+   "Name": "Ondeh",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Ondeh is a calm and clever dog. Rescued by Second Chance Rescue volunteers. 2 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 2.0,
+   "breed": "Mixed Breed",
+   "color": "Brown",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.4017,
+   "expected_days": 67.2,
+   "risk_tier": "high",
+   "need_score": 64.1,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 67 days of care",
+     "amount_rm": 402.0,
+     "why": "The model expects about 67 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 31.0,
+   "goal_rm": 582.0
+  },
+  {
+   "id": "demo028",
+   "Name": "Simba",
+   "Type": 1.0,
+   "Age": 96.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 2.0,
+   "VideoAmt": 0.0,
+   "Description": "Simba is a gentle and cuddly dog. About 8 years old. Vaccinated. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.7295,
+   "expected_days": 96.6,
+   "risk_tier": "high",
+   "need_score": 59.3,
+   "funding_goals": [
+    {
+     "id": "stay",
+     "title": "Sponsor 90 days of care",
+     "amount_rm": 540.0,
+     "why": "The model expects about 90 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 227.0,
+   "goal_rm": 540.0
+  },
+  {
+   "id": "demo029",
+   "Name": "Bella",
+   "Type": 1.0,
+   "Age": 3.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 4.0,
+   "VideoAmt": 1.0,
+   "Description": "Bella is an energetic and great with kids dog. 3 months old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.1977,
+   "expected_days": 47.5,
+   "risk_tier": "low",
+   "need_score": 48.3,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 48 days of care",
+     "amount_rm": 288.0,
+     "why": "The model expects about 48 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 244.0,
+   "goal_rm": 523.0
+  },
+  {
+   "id": "demo030",
+   "Name": "Roti",
+   "Type": 1.0,
+   "Age": 72.0,
+   "Gender": 2.0,
+   "MaturitySize": 3.0,
+   "FurLength": 2.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 7.0,
+   "VideoAmt": 0.0,
+   "Description": "Roti is a curious and clever dog. Rescued by Paws Haven volunteers. About 6 years old. Vaccinated. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 189.0,
+   "Color1": 1.0,
+   "breed": "Rottweiler",
+   "color": "Black",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.0871,
+   "expected_days": 45.2,
+   "risk_tier": "low",
+   "need_score": 6.3,
+   "funding_goals": [
+    {
+     "id": "stay",
+     "title": "Sponsor 45 days of care",
+     "amount_rm": 270.0,
+     "why": "The model expects about 45 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 16.0,
+   "goal_rm": 270.0
+  },
+  {
+   "id": "demo031",
+   "Name": "Latte",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 4.0,
+   "VideoAmt": 0.0,
+   "Description": "Latte is a calm and energetic dog. Rescued by Kampung Kitties volunteers. 2 months old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.0711,
+   "expected_days": 30.6,
+   "risk_tier": "low",
+   "need_score": 27.4,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 31 days of care",
+     "amount_rm": 186.0,
+     "why": "The model expects about 31 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 51.0,
+   "goal_rm": 421.0
+  },
+  {
+   "id": "demo032",
+   "Name": "Pixel",
+   "Type": 1.0,
+   "Age": 5.0,
+   "Gender": 2.0,
+   "MaturitySize": 1.0,
+   "FurLength": 2.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 2.0,
+   "VideoAmt": 0.0,
+   "Description": "Pixel is an affectionate and cuddly dog. Rescued by Second Chance Rescue volunteers. 5 months old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 72.0,
+   "Color1": 1.0,
+   "breed": "Corgi",
+   "color": "Black",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.1563,
+   "expected_days": 44.4,
+   "risk_tier": "low",
+   "need_score": 36.2,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 44 days of care",
+     "amount_rm": 264.0,
+     "why": "The model expects about 44 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 228.0,
+   "goal_rm": 444.0
+  },
+  {
+   "id": "demo033",
+   "Name": "Sambal",
+   "Type": 2.0,
+   "Age": 16.0,
+   "Gender": 2.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Sambal is a shy at first and playful cat. About 1 year old. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 265.0,
+   "Color1": 1.0,
+   "breed": "Domestic Medium Hair",
+   "color": "Black",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.5,
+   "expected_days": 73.0,
+   "risk_tier": "high",
+   "need_score": 69.3,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 73 days of care",
+     "amount_rm": 292.0,
+     "why": "The model expects about 73 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 120.0,
+   "goal_rm": 462.0
+  },
+  {
+   "id": "demo034",
+   "Name": "Daisy",
+   "Type": 1.0,
+   "Age": 2.0,
+   "Gender": 2.0,
+   "MaturitySize": 3.0,
+   "FurLength": 1.0,
+   "Vaccinated": 3.0,
+   "Dewormed": 1.0,
+   "Sterilized": 3.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 3.0,
+   "VideoAmt": 0.0,
+   "Description": "Daisy is an affectionate and cuddly dog. 2 months old dog. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.3727,
+   "expected_days": 63.0,
+   "risk_tier": "medium",
+   "need_score": 66.8,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is unknown."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 63 days of care",
+     "amount_rm": 378.0,
+     "why": "The model expects about 63 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 31.0,
+   "goal_rm": 608.0
+  },
+  {
+   "id": "demo035",
+   "Name": "Comet",
+   "Type": 1.0,
+   "Age": 6.0,
+   "Gender": 2.0,
+   "MaturitySize": 1.0,
+   "FurLength": 2.0,
+   "Vaccinated": 3.0,
+   "Dewormed": 1.0,
+   "Sterilized": 1.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 5.0,
+   "VideoAmt": 0.0,
+   "Description": "Comet is a friendly with other pets and shy at first dog. Rescued by Paws Haven volunteers. 6 months old dog. Dewormed. Already spayed/neutered. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 75.0,
+   "Color1": 2.0,
+   "breed": "Dachshund",
+   "color": "Brown",
+   "shelter_id": "s1",
+   "shelter": "Paws Haven (demo)",
+   "state": "Selangor",
+   "p_long_stay": 0.1121,
+   "expected_days": 41.7,
+   "risk_tier": "low",
+   "need_score": 15.5,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is unknown."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 42 days of care",
+     "amount_rm": 252.0,
+     "why": "The model expects about 42 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 90.0,
+   "goal_rm": 302.0
+  },
+  {
+   "id": "demo036",
+   "Name": "Toffee",
+   "Type": 1.0,
+   "Age": 1.0,
+   "Gender": 3.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 6.0,
+   "VideoAmt": 0.0,
+   "Description": "Toffee is a curious and cuddly dog. Rescued by Kampung Kitties volunteers. 1 month old dog. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s2",
+   "shelter": "Kampung Kitties (demo)",
+   "state": "Kuala Lumpur",
+   "p_long_stay": 0.1587,
+   "expected_days": 44.5,
+   "risk_tier": "low",
+   "need_score": 36.6,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 45 days of care",
+     "amount_rm": 270.0,
+     "why": "The model expects about 45 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 159.0,
+   "goal_rm": 450.0
+  },
+  {
+   "id": "demo037",
+   "Name": "Mimi",
+   "Type": 1.0,
+   "Age": 0.0,
+   "Gender": 3.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 1.0,
+   "VideoAmt": 0.0,
+   "Description": "Mimi is a friendly with other pets and gentle dog. 0 months old dog. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 307.0,
+   "Color1": 1.0,
+   "breed": "Mixed Breed",
+   "color": "Black",
+   "shelter_id": "s3",
+   "shelter": "Second Chance Rescue (demo)",
+   "state": "Pulau Pinang",
+   "p_long_stay": 0.3877,
+   "expected_days": 63.9,
+   "risk_tier": "high",
+   "need_score": 68.6,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 180.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 64 days of care",
+     "amount_rm": 384.0,
+     "why": "The model expects about 64 days until adoption (RM6/day)."
+    }
+   ],
+   "raised_rm": 216.0,
+   "goal_rm": 619.0
+  },
+  {
+   "id": "demo038",
+   "Name": "Rocky",
+   "Type": 2.0,
+   "Age": 1.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 2.0,
+   "Vaccinated": 2.0,
+   "Dewormed": 2.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 50.0,
+   "PhotoAmt": 3.0,
+   "VideoAmt": 0.0,
+   "Description": "Rocky is a calm and a little cheeky cat. Rescued by Furever Friends Johor volunteers. 1 month old cat. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 265.0,
+   "Color1": 1.0,
+   "breed": "Domestic Medium Hair",
+   "color": "Black",
+   "shelter_id": "s4",
+   "shelter": "Furever Friends Johor (demo)",
+   "state": "Johor",
+   "p_long_stay": 0.0532,
+   "expected_days": 24.4,
+   "risk_tier": "low",
+   "need_score": 19.3,
+   "funding_goals": [
+    {
+     "id": "vaccination",
+     "title": "Vaccination",
+     "amount_rm": 50.0,
+     "why": "Vaccination is not done."
+    },
+    {
+     "id": "deworming",
+     "title": "Deworming",
+     "amount_rm": 5.0,
+     "why": "Deworming is not done."
+    },
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter fund (when old enough)",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 24 days of care",
+     "amount_rm": 96.0,
+     "why": "The model expects about 24 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 156.0,
+   "goal_rm": 271.0
+  },
+  {
+   "id": "demo039",
+   "Name": "Tofu",
+   "Type": 2.0,
+   "Age": 9.0,
+   "Gender": 1.0,
+   "MaturitySize": 2.0,
+   "FurLength": 1.0,
+   "Vaccinated": 1.0,
+   "Dewormed": 1.0,
+   "Sterilized": 2.0,
+   "Health": 1.0,
+   "Fee": 0.0,
+   "PhotoAmt": 2.0,
+   "VideoAmt": 0.0,
+   "Description": "Tofu is an energetic and shy at first cat. 9 months old cat. Vaccinated. Dewormed. Healthy and ready for a new home. Serious adopters, please message me to arrange a visit.",
+   "Breed1": 292.0,
+   "Color1": 7.0,
+   "breed": "Siamese",
+   "color": "White",
+   "shelter_id": "s5",
+   "shelter": "Ipoh Strays Project (demo)",
+   "state": "Perak",
+   "p_long_stay": 0.2195,
+   "expected_days": 41.7,
+   "risk_tier": "low",
+   "need_score": 40.1,
+   "funding_goals": [
+    {
+     "id": "sterilization",
+     "title": "Spay/neuter",
+     "amount_rm": 120.0,
+     "why": "Prevents unwanted litters; most shelters require it."
+    },
+    {
+     "id": "stay",
+     "title": "Sponsor 42 days of care",
+     "amount_rm": 168.0,
+     "why": "The model expects about 42 days until adoption (RM4/day)."
+    }
+   ],
+   "raised_rm": 14.0,
+   "goal_rm": 288.0
+  }
+ ]
+}

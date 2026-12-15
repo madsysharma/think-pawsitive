@@ -1,0 +1,9 @@
+{
+  "name": "pawsitive-parity-tests",
+  "private": true,
+  "type": "module",
+  "description": "Runs the browser code (web/js) under Node so tests/test_parity.py can compare it with Python.",
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  }
+}

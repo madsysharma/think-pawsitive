@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Pawsitive cover</title>
+<style>
+  body { margin: 0; width: 1280px; height: 640px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         background: linear-gradient(135deg, #0f5257 0%, #13777e 100%); color: #fff; overflow: hidden; position: relative; }
+  .left { position: absolute; left: 70px; top: 70px; width: 640px; }
+  h1 { font-size: 78px; margin: 0; letter-spacing: -1px; display: flex; align-items: center; gap: 18px; }
+  .tag { font-size: 30px; line-height: 1.3; margin: 18px 0 34px; color: #e6f4f3; }
+  .pillars { display: flex; gap: 14px; }
+  .pill { background: rgba(255,255,255,.12); border-radius: 14px; padding: 14px 16px; width: 196px; }
+  .pill b { display: block; font-size: 21px; margin-bottom: 4px; } .pill span { font-size: 16px; color: #d6ecea; }
+  .stats { position: absolute; left: 70px; bottom: 56px; display: flex; gap: 40px; }
+  .stat b { display: block; font-size: 36px; color: #ffb37f; } .stat span { font-size: 16px; color: #d6ecea; }
+  .pets { position: absolute; right: 40px; top: 36px; width: 470px; height: 520px; }
+  .pets div { position: absolute; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,.25); line-height: 0; }
+  .badge { position: absolute; right: 60px; bottom: 34px; background: #e8743b; padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 18px; }
+</style></head>
+<body>
+  <div class="left">
+    <h1><svg viewBox="0 0 100 100" width="76" height="76"><circle cx="50" cy="62" r="22" fill="#e8743b"/><circle cx="26" cy="38" r="10" fill="#e8743b"/><circle cx="42" cy="24" r="10" fill="#e8743b"/><circle cx="58" cy="24" r="10" fill="#e8743b"/><circle cx="74" cy="38" r="10" fill="#e8743b"/></svg>Pawsitive</h1>
+    <p class="tag">Every minute you spend with shelter pets becomes money for their care.</p>
+    <div class="pillars">
+      <div class="pill"><b>Listing Doctor</b><span>predicts the wait, ranks free fixes, prices care</span></div>
+      <div class="pill"><b>Sponsor Match</b><span>learns your taste, puts need first</span></div>
+      <div class="pill"><b>Paw Points</b><span>sponsors pay per verified, bot-checked action</span></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>0.762</b><span>long-stay AUC on unseen rescuers</span></div>
+    <div class="stat"><b>50% → 1.7%</b><span>sponsor money reaching fraud</span></div>
+    <div class="stat"><b>RM0</b><span>hosting + inference to ~200k users</span></div>
+  </div>
+  <div class="pets" id="pets"></div>
+  <div class="badge">Runs in your browser</div>
+  <script type="module">
+    import { avatarSvg } from "../../web/js/ui.js";
+    const pets = [
+      { id: "a", Name: "Mochi", Type: 2, Color1: 3, x: 40, y: 10, s: 210 },
+      { id: "b", Name: "Kopi", Type: 1, Color1: 2, x: 250, y: 120, s: 200 },
+      { id: "c", Name: "Snowy", Type: 2, Color1: 7, x: 60, y: 250, s: 180 },
+      { id: "d", Name: "Oreo", Type: 1, Color1: 1, x: 270, y: 318, s: 150 },
+    ];
+    const root = document.getElementById("pets");
+    for (const p of pets) {
+      const d = document.createElement("div");
+      d.style.cssText = `left:${p.x}px;top:${p.y}px`;
+      d.innerHTML = avatarSvg(p, p.s);
+      root.append(d);
+    }
+    document.body.dataset.ready = "1";
+  </script>
+</body></html>

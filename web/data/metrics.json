@@ -1,0 +1,330 @@
+{
+ "listing": {
+  "data_source": "petfinder_adoption_table",
+  "n_rows": 14993,
+  "n_rescuers": 5595,
+  "shipped": {
+   "multi_logloss": 1.3560951657667277,
+   "accuracy_argmax": 0.3980524244647502,
+   "long_stay_auc": 0.7615090742580379,
+   "long_stay_brier": 0.1662646785310878,
+   "long_stay_ece": 0.01762696711047226,
+   "fast_adoption_auc": 0.686639805595953,
+   "expected_days_spearman": 0.39441721872967256,
+   "qwk": 0.3731205365016039,
+   "prior_logloss": 1.4653747758036493,
+   "mean_best_iter": 97.6
+  },
+  "ablations": {
+   "without_rescuer_listings": {
+    "multi_logloss": 1.3711639444969117,
+    "accuracy_argmax": 0.3905822717268058,
+    "long_stay_auc": 0.7459230812283832,
+    "long_stay_brier": 0.17008507347742774,
+    "long_stay_ece": 0.016681947239853643,
+    "fast_adoption_auc": 0.6816709425613107,
+    "expected_days_spearman": 0.3897634631785603,
+    "qwk": 0.3579891241616022,
+    "prior_logloss": 1.4653747758036493,
+    "mean_best_iter": 97.6
+   },
+   "plus_tfidf_1500_words": {
+    "multi_logloss": 1.3545857365534082,
+    "accuracy_argmax": 0.3980524244647502,
+    "long_stay_auc": 0.7642447568584735,
+    "long_stay_brier": 0.16633954573486473,
+    "long_stay_ece": 0.033209899623380994,
+    "fast_adoption_auc": 0.682935737281078,
+    "expected_days_spearman": 0.3919313230052318,
+    "qwk": 0.3361385915037135,
+    "prior_logloss": 1.4653747758036493,
+    "mean_best_iter": 75.4
+   },
+   "plus_tfidf_300_words_used_by_30plus_rescuers": {
+    "multi_logloss": 1.355860733832396,
+    "accuracy_argmax": 0.38771426665777364,
+    "long_stay_auc": 0.7649420517999105,
+    "long_stay_brier": 0.16618195025652885,
+    "long_stay_ece": 0.02708237551447543,
+    "fast_adoption_auc": 0.6848683919404357,
+    "expected_days_spearman": 0.39524369470817394,
+    "qwk": 0.3333959883180049,
+    "prior_logloss": 1.4653747758036493,
+    "mean_best_iter": 80.2
+   },
+   "leaky_random_kfold_same_features": {
+    "multi_logloss": 1.2879060142666356,
+    "accuracy_argmax": 0.4374041219235643,
+    "long_stay_auc": 0.8152938971828622,
+    "long_stay_brier": 0.15030871603542756,
+    "long_stay_ece": 0.01647149856905411,
+    "fast_adoption_auc": 0.7235605026662192,
+    "expected_days_spearman": 0.4620482386337582,
+    "qwk": 0.4414418054041396,
+    "prior_logloss": 1.4653747758036493,
+    "mean_best_iter": 194.4
+   }
+  },
+  "final_n_rounds": 107,
+  "qwk_thresholds": [
+   0.5219984081710349,
+   1.7807311597742408,
+   2.4441095990458206,
+   2.741585208069755
+  ],
+  "onnx_bytes": 948885
+ },
+ "fraud": {
+  "train_user_days": 8695,
+  "test_user_days": 3860,
+  "held_out_family": "point_farmer",
+  "test_all_families": {
+   "roc_auc": 0.9888763382881031,
+   "pr_auc": 0.9754873166948791,
+   "roc_auc_gbm_only": 0.9858905800082269,
+   "roc_auc_anomaly_only": 0.9922420981244512,
+   "honest_user_days_flagged": 0.0025437201907790143,
+   "fraud_user_days_caught": 0.827972027972028,
+   "fraud_points_blocked": 0.8320023918368922,
+   "honest_points_withheld": 0.010135839190648505,
+   "per_family_flag_rate": {
+    "bot_scripted": 1.0,
+    "click_farm": 1.0,
+    "human_casual": 0.0004347826086956522,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.011570247933884297,
+    "point_farmer": 0.39408866995073893
+   },
+   "per_family_flag_rate_gbm_only": {
+    "bot_scripted": 1.0,
+    "click_farm": 1.0,
+    "human_casual": 0.0,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.0,
+    "point_farmer": 0.0
+   },
+   "per_family_flag_rate_anomaly_only": {
+    "bot_scripted": 0.8054298642533937,
+    "click_farm": 0.1718213058419244,
+    "human_casual": 0.0004347826086956522,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.011570247933884297,
+    "point_farmer": 0.39408866995073893
+   },
+   "share_of_unfiltered_payout_to_fraud": 0.4955078087664634,
+   "share_of_filtered_payout_to_fraud": 0.14287823483574622
+  },
+  "test_seen_families_only": {
+   "roc_auc": 0.9995131160572337,
+   "pr_auc": 0.9965220970846487,
+   "roc_auc_gbm_only": 1.0,
+   "roc_auc_anomaly_only": 0.9938810363672496,
+   "honest_user_days_flagged": 0.0025437201907790143,
+   "fraud_user_days_caught": 1.0,
+   "fraud_points_blocked": 1.0,
+   "honest_points_withheld": 0.010135839190648505,
+   "per_family_flag_rate": {
+    "bot_scripted": 1.0,
+    "click_farm": 1.0,
+    "human_casual": 0.0004347826086956522,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.011570247933884297
+   },
+   "per_family_flag_rate_gbm_only": {
+    "bot_scripted": 1.0,
+    "click_farm": 1.0,
+    "human_casual": 0.0,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.0
+   },
+   "per_family_flag_rate_anomaly_only": {
+    "bot_scripted": 0.8054298642533937,
+    "click_farm": 0.1718213058419244,
+    "human_casual": 0.0004347826086956522,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.011570247933884297
+   },
+   "share_of_unfiltered_payout_to_fraud": 0.41298086012656116,
+   "share_of_filtered_payout_to_fraud": 0.0
+  },
+  "after_one_review_cycle": {
+   "confirmed_labels_used": 171,
+   "roc_auc": 0.9992889145830323,
+   "pr_auc": 0.9959220839066678,
+   "roc_auc_gbm_only": 0.9999826564532448,
+   "roc_auc_anomaly_only": 0.983252804429275,
+   "honest_user_days_flagged": 0.002861685214626391,
+   "fraud_user_days_caught": 0.9818181818181818,
+   "fraud_points_blocked": 0.9828520726038231,
+   "honest_points_withheld": 0.011556751226720724,
+   "per_family_flag_rate": {
+    "bot_scripted": 1.0,
+    "click_farm": 1.0,
+    "human_casual": 0.0004347826086956522,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.013223140495867768,
+    "point_farmer": 0.9359605911330049
+   },
+   "per_family_flag_rate_gbm_only": {
+    "bot_scripted": 1.0,
+    "click_farm": 1.0,
+    "human_casual": 0.0,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.0,
+    "point_farmer": 0.9359605911330049
+   },
+   "per_family_flag_rate_anomaly_only": {
+    "bot_scripted": 0.7963800904977375,
+    "click_farm": 0.054982817869415807,
+    "human_casual": 0.0004347826086956522,
+    "human_shared_device": 0.0,
+    "human_superfan": 0.013223140495867768,
+    "point_farmer": 0.04926108374384237
+   },
+   "share_of_unfiltered_payout_to_fraud": 0.4955078087664634,
+   "share_of_filtered_payout_to_fraud": 0.01675398590328295
+  },
+  "simulated_users": 6000,
+  "simulated_events": 670903
+ },
+ "matching": {
+  "n_simulated_donors": 400,
+  "swipes_per_donor": 12,
+  "by_policy": {
+   "need_only": {
+    "like_rate_during_swipes": 0.3894,
+    "top5_true_like_prob": 0.3938,
+    "top5_need_weighted_value": 23.2842
+   },
+   "pawsitive": {
+    "like_rate_during_swipes": 0.4979,
+    "top5_true_like_prob": 0.4769,
+    "top5_need_weighted_value": 27.3347
+   },
+   "random": {
+    "like_rate_during_swipes": 0.3906,
+    "top5_true_like_prob": 0.4057,
+    "top5_need_weighted_value": 19.2929
+   }
+  },
+  "note": "Synthetic donors with hidden preferences; measures learning, not real behaviour."
+ },
+ "economics": {
+  "funds_per_1k_mau_rm": {
+   "donations_net_rm": {
+    "p5": 234.8,
+    "p50": 657.68,
+    "p95": 1577.91
+   },
+   "sponsor_points_rm": {
+    "p5": 323.99,
+    "p50": 760.49,
+    "p95": 1529.96
+   },
+   "boost_pack_net_rm": {
+    "p5": 36.5,
+    "p50": 102.38,
+    "p95": 247.82
+   },
+   "total_rm": {
+    "p5": 887.83,
+    "p50": 1613.73,
+    "p95": 2729.24
+   },
+   "total_without_sponsor_rm": {
+    "p5": 337.09,
+    "p50": 776.53,
+    "p95": 1704.06
+   }
+  },
+  "infra_cost_by_scale": [
+   {
+    "mau": 1000,
+    "dynamic_requests": 12000.0,
+    "workers_tier": "free",
+    "infra_usd": 0.0,
+    "infra_rm": 0.0,
+    "infra_rm_per_1k_mau": 0.0
+   },
+   {
+    "mau": 10000,
+    "dynamic_requests": 120000.0,
+    "workers_tier": "free",
+    "infra_usd": 0.0,
+    "infra_rm": 0.0,
+    "infra_rm_per_1k_mau": 0.0
+   },
+   {
+    "mau": 100000,
+    "dynamic_requests": 1200000.0,
+    "workers_tier": "free",
+    "infra_usd": 0.0,
+    "infra_rm": 0.0,
+    "infra_rm_per_1k_mau": 0.0
+   },
+   {
+    "mau": 1000000,
+    "dynamic_requests": 12000000.0,
+    "workers_tier": "paid",
+    "infra_usd": 5.6,
+    "infra_rm": 23.52,
+    "infra_rm_per_1k_mau": 0.02352
+   }
+  ],
+  "worst_infra_rm_per_1k_mau": 0.0235,
+  "p5_funds_to_cost_ratio": 37747.9,
+  "payment_fee_share_of_gift_p50": 0.04,
+  "assumptions": {
+   "costs": {
+    "usd_to_rm": 4.2,
+    "dynamic_requests_per_mau": 12.0,
+    "event_bytes_per_mau": 10000,
+    "workers_free_requests_per_day": 100000,
+    "workers_paid_base_usd": 5.0,
+    "workers_paid_included_requests": 10000000,
+    "workers_paid_usd_per_million": 0.3,
+    "static_hosting_usd": 0.0,
+    "inference_usd": 0.0,
+    "fpx_fee_rm": 1.0
+   },
+   "funds": {
+    "donor_rate": [
+     0.005,
+     0.015,
+     0.04
+    ],
+    "gift_rm": [
+     10.0,
+     25.0,
+     80.0
+    ],
+    "points_active_share": [
+     0.1,
+     0.25,
+     0.45
+    ],
+    "verified_points_per_active": [
+     40.0,
+     120.0,
+     300.0
+    ],
+    "rescuer_share": [
+     0.03,
+     0.08,
+     0.15
+    ],
+    "boost_uptake": [
+     0.03,
+     0.1,
+     0.25
+    ],
+    "boost_price_rm": [
+     5.0,
+     10.0,
+     20.0
+    ]
+   },
+   "points_rm_per_point": 0.02
+  }
+ }
+}

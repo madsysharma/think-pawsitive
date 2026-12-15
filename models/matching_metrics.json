@@ -1,0 +1,22 @@
+{
+  "n_simulated_donors": 400,
+  "swipes_per_donor": 12,
+  "by_policy": {
+    "need_only": {
+      "like_rate_during_swipes": 0.3894,
+      "top5_true_like_prob": 0.3938,
+      "top5_need_weighted_value": 23.2842
+    },
+    "pawsitive": {
+      "like_rate_during_swipes": 0.4979,
+      "top5_true_like_prob": 0.4769,
+      "top5_need_weighted_value": 27.3347
+    },
+    "random": {
+      "like_rate_during_swipes": 0.3906,
+      "top5_true_like_prob": 0.4057,
+      "top5_need_weighted_value": 19.2929
+    }
+  },
+  "note": "Synthetic donors with hidden preferences; measures learning, not real behaviour."
+}

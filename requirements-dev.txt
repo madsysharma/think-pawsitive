@@ -1,0 +1,12 @@
+# Training, ONNX export, the notebook and tests.
+-r requirements.txt
+onnx>=1.16
+onnxruntime>=1.18
+onnxmltools>=1.12
+skl2onnx>=1.17
+matplotlib>=3.8
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
+pytest>=8.0
+httpx>=0.27

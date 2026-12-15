@@ -1,0 +1,113 @@
+{
+  "train_user_days": 8695,
+  "test_user_days": 3860,
+  "held_out_family": "point_farmer",
+  "test_all_families": {
+    "roc_auc": 0.9888763382881031,
+    "pr_auc": 0.9754873166948791,
+    "roc_auc_gbm_only": 0.9858905800082269,
+    "roc_auc_anomaly_only": 0.9922420981244512,
+    "honest_user_days_flagged": 0.0025437201907790143,
+    "fraud_user_days_caught": 0.827972027972028,
+    "fraud_points_blocked": 0.8320023918368922,
+    "honest_points_withheld": 0.010135839190648505,
+    "per_family_flag_rate": {
+      "bot_scripted": 1.0,
+      "click_farm": 1.0,
+      "human_casual": 0.0004347826086956522,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.011570247933884297,
+      "point_farmer": 0.39408866995073893
+    },
+    "per_family_flag_rate_gbm_only": {
+      "bot_scripted": 1.0,
+      "click_farm": 1.0,
+      "human_casual": 0.0,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.0,
+      "point_farmer": 0.0
+    },
+    "per_family_flag_rate_anomaly_only": {
+      "bot_scripted": 0.8054298642533937,
+      "click_farm": 0.1718213058419244,
+      "human_casual": 0.0004347826086956522,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.011570247933884297,
+      "point_farmer": 0.39408866995073893
+    },
+    "share_of_unfiltered_payout_to_fraud": 0.4955078087664634,
+    "share_of_filtered_payout_to_fraud": 0.14287823483574622
+  },
+  "test_seen_families_only": {
+    "roc_auc": 0.9995131160572337,
+    "pr_auc": 0.9965220970846487,
+    "roc_auc_gbm_only": 1.0,
+    "roc_auc_anomaly_only": 0.9938810363672496,
+    "honest_user_days_flagged": 0.0025437201907790143,
+    "fraud_user_days_caught": 1.0,
+    "fraud_points_blocked": 1.0,
+    "honest_points_withheld": 0.010135839190648505,
+    "per_family_flag_rate": {
+      "bot_scripted": 1.0,
+      "click_farm": 1.0,
+      "human_casual": 0.0004347826086956522,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.011570247933884297
+    },
+    "per_family_flag_rate_gbm_only": {
+      "bot_scripted": 1.0,
+      "click_farm": 1.0,
+      "human_casual": 0.0,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.0
+    },
+    "per_family_flag_rate_anomaly_only": {
+      "bot_scripted": 0.8054298642533937,
+      "click_farm": 0.1718213058419244,
+      "human_casual": 0.0004347826086956522,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.011570247933884297
+    },
+    "share_of_unfiltered_payout_to_fraud": 0.41298086012656116,
+    "share_of_filtered_payout_to_fraud": 0.0
+  },
+  "after_one_review_cycle": {
+    "confirmed_labels_used": 171,
+    "roc_auc": 0.9992889145830323,
+    "pr_auc": 0.9959220839066678,
+    "roc_auc_gbm_only": 0.9999826564532448,
+    "roc_auc_anomaly_only": 0.983252804429275,
+    "honest_user_days_flagged": 0.002861685214626391,
+    "fraud_user_days_caught": 0.9818181818181818,
+    "fraud_points_blocked": 0.9828520726038231,
+    "honest_points_withheld": 0.011556751226720724,
+    "per_family_flag_rate": {
+      "bot_scripted": 1.0,
+      "click_farm": 1.0,
+      "human_casual": 0.0004347826086956522,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.013223140495867768,
+      "point_farmer": 0.9359605911330049
+    },
+    "per_family_flag_rate_gbm_only": {
+      "bot_scripted": 1.0,
+      "click_farm": 1.0,
+      "human_casual": 0.0,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.0,
+      "point_farmer": 0.9359605911330049
+    },
+    "per_family_flag_rate_anomaly_only": {
+      "bot_scripted": 0.7963800904977375,
+      "click_farm": 0.054982817869415807,
+      "human_casual": 0.0004347826086956522,
+      "human_shared_device": 0.0,
+      "human_superfan": 0.013223140495867768,
+      "point_farmer": 0.04926108374384237
+    },
+    "share_of_unfiltered_payout_to_fraud": 0.4955078087664634,
+    "share_of_filtered_payout_to_fraud": 0.01675398590328295
+  },
+  "simulated_users": 6000,
+  "simulated_events": 670903
+}

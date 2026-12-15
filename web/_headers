@@ -1,0 +1,5 @@
+# Cloudflare Pages / Netlify cache rules: models and the runtime change only on release.
+/models/*
+  Cache-Control: public, max-age=86400
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable

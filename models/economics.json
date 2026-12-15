@@ -1,0 +1,118 @@
+{
+  "funds_per_1k_mau_rm": {
+    "donations_net_rm": {
+      "p5": 234.8,
+      "p50": 657.68,
+      "p95": 1577.91
+    },
+    "sponsor_points_rm": {
+      "p5": 323.99,
+      "p50": 760.49,
+      "p95": 1529.96
+    },
+    "boost_pack_net_rm": {
+      "p5": 36.5,
+      "p50": 102.38,
+      "p95": 247.82
+    },
+    "total_rm": {
+      "p5": 887.83,
+      "p50": 1613.73,
+      "p95": 2729.24
+    },
+    "total_without_sponsor_rm": {
+      "p5": 337.09,
+      "p50": 776.53,
+      "p95": 1704.06
+    }
+  },
+  "infra_cost_by_scale": [
+    {
+      "mau": 1000,
+      "dynamic_requests": 12000.0,
+      "workers_tier": "free",
+      "infra_usd": 0.0,
+      "infra_rm": 0.0,
+      "infra_rm_per_1k_mau": 0.0
+    },
+    {
+      "mau": 10000,
+      "dynamic_requests": 120000.0,
+      "workers_tier": "free",
+      "infra_usd": 0.0,
+      "infra_rm": 0.0,
+      "infra_rm_per_1k_mau": 0.0
+    },
+    {
+      "mau": 100000,
+      "dynamic_requests": 1200000.0,
+      "workers_tier": "free",
+      "infra_usd": 0.0,
+      "infra_rm": 0.0,
+      "infra_rm_per_1k_mau": 0.0
+    },
+    {
+      "mau": 1000000,
+      "dynamic_requests": 12000000.0,
+      "workers_tier": "paid",
+      "infra_usd": 5.6,
+      "infra_rm": 23.52,
+      "infra_rm_per_1k_mau": 0.02352
+    }
+  ],
+  "worst_infra_rm_per_1k_mau": 0.0235,
+  "p5_funds_to_cost_ratio": 37747.9,
+  "payment_fee_share_of_gift_p50": 0.04,
+  "assumptions": {
+    "costs": {
+      "usd_to_rm": 4.2,
+      "dynamic_requests_per_mau": 12.0,
+      "event_bytes_per_mau": 10000,
+      "workers_free_requests_per_day": 100000,
+      "workers_paid_base_usd": 5.0,
+      "workers_paid_included_requests": 10000000,
+      "workers_paid_usd_per_million": 0.3,
+      "static_hosting_usd": 0.0,
+      "inference_usd": 0.0,
+      "fpx_fee_rm": 1.0
+    },
+    "funds": {
+      "donor_rate": [
+        0.005,
+        0.015,
+        0.04
+      ],
+      "gift_rm": [
+        10.0,
+        25.0,
+        80.0
+      ],
+      "points_active_share": [
+        0.1,
+        0.25,
+        0.45
+      ],
+      "verified_points_per_active": [
+        40.0,
+        120.0,
+        300.0
+      ],
+      "rescuer_share": [
+        0.03,
+        0.08,
+        0.15
+      ],
+      "boost_uptake": [
+        0.03,
+        0.1,
+        0.25
+      ],
+      "boost_price_rm": [
+        5.0,
+        10.0,
+        20.0
+      ]
+    },
+    "points_rm_per_point": 0.02
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pawsitive: turn pet-lover attention into shelter funding</title>
+  <meta name="description" content="AI fundraising for PetFinder.my shelters and rescuers: Listing Doctor, Sponsor Match and verified Paw Points. Runs in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='62' r='22' fill='%23e8743b'/%3E%3Ccircle cx='26' cy='38' r='10' fill='%23e8743b'/%3E%3Ccircle cx='42' cy='24' r='10' fill='%23e8743b'/%3E%3Ccircle cx='58' cy='24' r='10' fill='%23e8743b'/%3E%3Ccircle cx='74' cy='38' r='10' fill='%23e8743b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="vendor/ort/ort.wasm.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="brand">
+      <svg viewBox="0 0 100 100" width="36" height="36" aria-hidden="true"><circle cx="50" cy="62" r="22" fill="#e8743b"/><circle cx="26" cy="38" r="10" fill="#e8743b"/><circle cx="42" cy="24" r="10" fill="#e8743b"/><circle cx="58" cy="24" r="10" fill="#e8743b"/><circle cx="74" cy="38" r="10" fill="#e8743b"/></svg>
+      <div><h1>Pawsitive</h1><p>Every minute you spend with shelter pets becomes money for their care.</p></div>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a class="tab" data-tab="doctor" href="#doctor">Listing Doctor <small>rescuers</small></a>
+      <a class="tab" data-tab="match" href="#match">Sponsor Match <small>donors</small></a>
+      <a class="tab" data-tab="points" href="#points">Paw Points <small>everyone</small></a>
+      <a class="tab" data-tab="impact" href="#impact">Impact <small>transparency</small></a>
+    </nav>
+  </header>
+  <div class="demo-banner" role="note">
+    Demo: synthetic pets and shelters, no real payments. All AI runs in your browser; nothing you type or upload leaves this device.
+    <button id="reset-demo" class="link-btn" type="button">Reset demo</button>
+  </div>
+  <div id="loading" class="loading">Loading models (about 2 MB, cached after the first visit)…</div>
+  <main id="app" hidden>
+    <section id="doctor" aria-label="Listing Doctor"></section>
+    <section id="match" aria-label="Sponsor Match" hidden></section>
+    <section id="points" aria-label="Paw Points" hidden></section>
+    <section id="impact" aria-label="Impact" hidden></section>
+  </main>
+  <footer class="site-foot">
+    Pawsitive · submission for the Kaggle competition "PetFinder.my - AI Fur Good" · open source (Apache-2.0) ·
+    not affiliated with or endorsed by PetFinder.my.
+  </footer>
+</body>
+</html>
