@@ -45,10 +45,12 @@ def js_out(tmp_path_factory):
     ev, _ = simulate_events(n_users=150, n_days=1, seed=5)
     events = ev.astype({"pet_id": str}).to_dict(orient="records")
     payload = {"listings": _listings(), "n_diagnose": 25, "events": events}
-    (tmp / "in.json").write_text(json.dumps(payload))
+    # Explicit UTF-8: on Windows the default text encoding is cp1252, which cannot read the
+    # emoji and Chinese characters that Node writes into out.json.
+    (tmp / "in.json").write_text(json.dumps(payload), encoding="utf-8")
     subprocess.run(["node", str(JS / "parity.mjs"), str(tmp / "in.json"), str(tmp / "out.json")],
                    check=True, cwd=ROOT, timeout=300)
-    return payload, json.loads((tmp / "out.json").read_text())
+    return payload, json.loads((tmp / "out.json").read_text(encoding="utf-8"))
 
 
 def test_feature_vectors_match(listing_model, js_out):

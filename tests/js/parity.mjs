@@ -3,14 +3,16 @@
 // the Python test generated, so the two implementations can be compared.
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import * as ort from "onnxruntime-web";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const web = path.resolve(here, "../../web");
-const { FeatureSpec } = await import(path.join(web, "js/features.js"));
-const { diagnose } = await import(path.join(web, "js/doctor.js"));
-const { userDayFeatures, featureMatrix, FRAUD_FEATURES } = await import(path.join(web, "js/points.js"));
+// import() needs a file:// URL: a bare Windows path such as C:\... is rejected by Node's ESM loader.
+const load = (rel) => import(pathToFileURL(path.join(web, rel)).href);
+const { FeatureSpec } = await load("js/features.js");
+const { diagnose } = await load("js/doctor.js");
+const { userDayFeatures, featureMatrix, FRAUD_FEATURES } = await load("js/points.js");
 
 ort.env.wasm.numThreads = 1;
 ort.env.logLevel = "error";

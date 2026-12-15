@@ -1,6 +1,6 @@
 # Judges' guide: a 5-minute tour, and how to test with your own inputs
 
-Live demo: https://YOUR_GITHUB_USER.github.io/pawsitive/
+Live demo: https://YOUR_GITHUB_USER.github.io/think-pawsitive/
 
 - Everything runs in your browser.
 - No sign-in is needed.
@@ -44,6 +44,10 @@ This tab shows the money flow, your local demo ledger, the validation tables for
 
 ## 5. API (optional, if deployed)
 
+Start the API first (see the README's quick start), or use the deployed URL.
+
+**macOS / Linux:**
+
 ```bash
 BASE=http://localhost:8000   # or the deployed URL
 
@@ -59,11 +63,49 @@ curl -s -X POST $BASE/api/fraud/score -H 'content-type: application/json' \
                  {"user_id":"u1","ts":1766000004,"action":"share_card","pet_id":"demo002"}]}'
 ```
 
+**Windows PowerShell.** In Windows PowerShell, `curl` is an alias for `Invoke-WebRequest` and does not accept the flags above, so these examples use `Invoke-RestMethod`:
+
+```powershell
+$base = "http://localhost:8000"   # or the deployed URL
+
+# Listing Doctor on any listing (unknown fields fall back to defaults)
+$listing = @{
+  Type = 2; Name = "Kopi"; Age = 4; Breed1 = 266; Gender = 1; Color1 = 2
+  Vaccinated = 2; Dewormed = 1; Sterilized = 2; PhotoAmt = 2; Fee = 0
+  Description = "Kopi is a curious kitten who purrs non-stop."; RescuerListings = 1
+}
+Invoke-RestMethod -Method Post -Uri "$base/api/listing/diagnose" -ContentType "application/json" `
+  -Body ($listing | ConvertTo-Json) | ConvertTo-Json -Depth 6
+
+# Score any event log
+$log = @{ events = @(
+  @{ user_id = "u1"; ts = 1766000000; action = "share_card"; pet_id = "demo001" },
+  @{ user_id = "u1"; ts = 1766000004; action = "share_card"; pet_id = "demo002" }
+) }
+(Invoke-RestMethod -Method Post -Uri "$base/api/fraud/score" -ContentType "application/json" `
+  -Body ($log | ConvertTo-Json -Depth 4)).user_days | Format-Table
+```
+
+The backtick (`` ` ``) at the end of a line continues the command on the next line in PowerShell, like `\` in bash.
+
 ## 6. Reproduce the numbers
 
+**macOS / Linux:**
+
 ```bash
-pip install -r requirements-dev.txt && npm install --prefix tests/js
+python -m pip install -r requirements-dev.txt
+npm install --prefix tests/js
 PAWSITIVE_DATA=/path/to/train.csv python scripts/train_all.py
+python -m pytest -q
+```
+
+**Windows PowerShell:**
+
+```powershell
+python -m pip install -r requirements-dev.txt
+npm.cmd install --prefix tests/js
+$env:PAWSITIVE_DATA = "C:\path\to\train.csv"
+python scripts\train_all.py
 python -m pytest -q
 ```
 

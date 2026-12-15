@@ -4,9 +4,9 @@ The website is the folder `web/`. It needs no build step and no server code, so 
 
 ## Option A: GitHub Pages (recommended; free, always on)
 
-1. Create a public GitHub repository named `pawsitive` and push this project to it.
+1. Create a public GitHub repository named `think-pawsitive` and push this project to it.
 2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Push to `main`. The workflow `.github/workflows/pages.yml` publishes `web/` to `https://<your-user>.github.io/pawsitive/`.
+3. Push to `main`. The workflow `.github/workflows/pages.yml` publishes `web/` to `https://<your-user>.github.io/think-pawsitive/`.
 4. Open the link and check that the four tabs load. The first visit downloads about 5.5 MB (3.6 MB of it is the WebAssembly runtime); later visits use the cache.
 
 ## Option B: Cloudflare Pages (free; static requests are free and unlimited)
@@ -23,14 +23,28 @@ Create a Space with the **Static** SDK and upload the contents of `web/` to its 
 
 The demo does not need the API: the Fraud Lab runs the same pipeline in the browser. Deploy the API when you want real accounts and payouts, or to let judges call `/api/...` endpoints.
 
-```bash
-# Local
-pip install -r requirements.txt
-PAWSITIVE_ADMIN_TOKEN=choose-a-secret PAWSITIVE_IP_SALT=choose-another uvicorn pawsitive.api:app --port 8000
+**Local, macOS / Linux:**
 
-# Container (Cloud Run, Fly.io, Render, any VPS)
-docker build -t pawsitive .
-docker run -p 7860:7860 -e PAWSITIVE_ADMIN_TOKEN=choose-a-secret -e PAWSITIVE_IP_SALT=choose-another pawsitive
+```bash
+python -m pip install -r requirements.txt
+PAWSITIVE_ADMIN_TOKEN=choose-a-secret PAWSITIVE_IP_SALT=choose-another \
+  python -m uvicorn pawsitive.api:app --port 8000
+```
+
+**Local, Windows PowerShell** (variables first, one per line; they last until you close the window):
+
+```powershell
+python -m pip install -r requirements.txt
+$env:PAWSITIVE_ADMIN_TOKEN = "choose-a-secret"
+$env:PAWSITIVE_IP_SALT = "choose-another"
+python -m uvicorn pawsitive.api:app --port 8000
+```
+
+**Container** (Cloud Run, Fly.io, Render, any VPS, or Docker Desktop on Windows). The commands are the same in bash and PowerShell when written on one line:
+
+```bash
+docker build -t think-pawsitive .
+docker run -p 7860:7860 -e PAWSITIVE_ADMIN_TOKEN=choose-a-secret -e PAWSITIVE_IP_SALT=choose-another think-pawsitive
 ```
 
 | Variable | Purpose | Default |
@@ -41,7 +55,20 @@ docker run -p 7860:7860 -e PAWSITIVE_ADMIN_TOKEN=choose-a-secret -e PAWSITIVE_IP
 | `PAWSITIVE_DATA` | path to the listing table for training | auto-detect |
 | `PAWSITIVE_OUTPUT_DIR` | where training writes `models/` and `web/models/` | the repository |
 
-**Settlement schedule.** Call `POST /api/settle?day=<unix_day>&sponsor_pool_rm=<amount>` once a day, for example from a cron job or a GitHub Actions schedule, with the admin header.
+**Settlement schedule.** Call `POST /api/settle?day=<unix_day>&sponsor_pool_rm=<amount>` once a day with the admin header, for example from a cron job, a GitHub Actions schedule or Windows Task Scheduler. `<unix_day>` is the number of whole days since 1 January 1970 (UTC).
+
+```bash
+# macOS / Linux: settle today with a RM50 sponsor pool
+DAY=$(( $(date -u +%s) / 86400 ))
+curl -s -X POST "http://localhost:8000/api/settle?day=$DAY&sponsor_pool_rm=50" -H "X-Admin-Token: $PAWSITIVE_ADMIN_TOKEN"
+```
+
+```powershell
+# Windows PowerShell: settle today with a RM50 sponsor pool
+$day = [math]::Floor([DateTimeOffset]::UtcNow.ToUnixTimeSeconds() / 86400)
+Invoke-RestMethod -Method Post -Uri "http://localhost:8000/api/settle?day=$day&sponsor_pool_rm=50" `
+  -Headers @{ "X-Admin-Token" = $env:PAWSITIVE_ADMIN_TOKEN }
+```
 
 **At scale.** The same ledger logic ports to a Cloudflare Worker with D1 (SQLite) in about 200 lines. Free-tier limits are 100,000 requests per day and 5 GB of storage; `docs/BUSINESS_MODEL.md` has the cost table.
 
@@ -49,4 +76,4 @@ docker run -p 7860:7860 -e PAWSITIVE_ADMIN_TOKEN=choose-a-secret -e PAWSITIVE_IP
 
 - GitHub Pages and Cloudflare Pages do not sleep.
 - Don't rename the repository after submitting, because the link would break.
-- If you change the models, rerun `python scripts/train_all.py` and `python -m pytest -q` before pushing. The parity tests catch any mismatch between Python and the browser.
+- If you change the models, rerun `python scripts/train_all.py` and `python -m pytest -q` before pushing (on Windows: `python scripts\train_all.py`, or `.\tasks.ps1 train` then `.\tasks.ps1 test`). The parity tests catch any mismatch between Python and the browser.

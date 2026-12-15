@@ -11,23 +11,31 @@ Before relying on them, check these dates and the full rules on the Kaggle compe
 ## 1. Accounts and placeholders (10 minutes)
 
 - [ ] Join the competition on Kaggle and accept the rules.
-- [ ] Replace the placeholders across the repository:
+- [ ] Replace the placeholders across the repository. This command is the same in PowerShell and bash; run it from the project folder. Leave out `--kaggle` or `--video` until you have them, and run it again later to fill those in. Add `--dry-run` first if you want to see which files would change.
 
-  ```bash
-  grep -rl "YOUR_GITHUB_USER\|YOUR_KAGGLE_USER\|YOUR_VIDEO_ID" --exclude-dir=node_modules . | \
-    xargs sed -i 's/YOUR_GITHUB_USER/<github-user>/g; s/YOUR_KAGGLE_USER/<kaggle-user>/g; s/YOUR_VIDEO_ID/<id>/g'
   ```
+  python scripts/fill_placeholders.py --github madsysharma --kaggle <kaggle-user> --video <youtube-id>
+  ```
+
+  It replaces `YOUR_GITHUB_USER`, `YOUR_KAGGLE_USER` and `YOUR_VIDEO_ID` in the README, Writeup, judges' guide and notebook. It keeps files as UTF-8 and leaves line endings unchanged; avoid PowerShell's `Set-Content` for this job, because in Windows PowerShell it re-encodes files and would damage characters such as `→` and `≈`.
 
 ## 2. Code and live system (15 minutes)
 
-- [ ] Create a **public** GitHub repository named `pawsitive` and push the project.
+- [ ] Create a **public** GitHub repository named `think-pawsitive` and push the project. On Windows, commit the included `.gitattributes`: it keeps `scripts/get_data.sh` with Unix line endings, so the GitHub Actions workflows and Git Bash can run it.
 - [ ] Set **Settings → Pages → Source: GitHub Actions** and wait for the `deploy-site` workflow to finish.
-- [ ] Open `https://<github-user>.github.io/pawsitive/` in a private window and follow `docs/JUDGES_GUIDE.md` end to end.
+- [ ] Open `https://<github-user>.github.io/think-pawsitive/` in a private window and follow `docs/JUDGES_GUIDE.md` end to end.
 - [ ] Check that the `tests` workflow passes on GitHub.
 
 ## 3. Public Kaggle notebook (20 minutes)
 
-- [ ] In Kaggle, create **Datasets → New dataset → `pawsitive-code`**, uploading the repository as a zip. Skip `node_modules`; the notebook only needs the `pawsitive/` package. Alternatively, turn on Internet in the notebook so the setup cell can `git clone` the repository.
+- [ ] Build the code zip for Kaggle (same command in PowerShell and bash):
+
+  ```
+  python scripts/make_kaggle_code_zip.py
+  ```
+
+  This writes `pawsitive-code.zip`, which holds only the `pawsitive/` package and two small label files. It never includes downloaded competition data such as `data/train.csv`, which matters because the dataset will be public.
+- [ ] In Kaggle, open **Datasets → New Dataset**, upload `pawsitive-code.zip`, name the dataset `pawsitive-code` and make it **Public**. Alternatively, turn on Internet in the notebook so the setup cell can `git clone` the GitHub repository instead.
 - [ ] Create a notebook from `notebooks/pawsitive_end_to_end.ipynb` (**File → Import notebook**).
 - [ ] Attach the **competition's starter data** and the `pawsitive-code` dataset.
 - [ ] Press **Run all** (about 5 minutes on CPU). Confirm the numbers match the Writeup; if the starter data differs from the 2019 table, update the Writeup's numbers from the notebook output.

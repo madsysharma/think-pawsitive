@@ -60,16 +60,30 @@ class FraudModel:
 
     # ------------------------------------------------------------------ persistence
     def save(self, directory: Path = MODELS_DIR) -> None:
+        """Saved as a plain dict of library objects (LightGBM, scikit-learn) and numbers, so the
+        file does not depend on this package's module name and survives a rename."""
         import joblib
 
         directory.mkdir(parents=True, exist_ok=True)
-        joblib.dump(self, directory / "fraud_model.joblib")
+        joblib.dump({"format": 2, "gbm": self.gbm, "iso": self.iso, "iso_center": self.iso_center,
+                     "iso_scale": self.iso_scale, "threshold": self.threshold},
+                    directory / "fraud_model.joblib")
 
     @staticmethod
     def load(directory: Path = MODELS_DIR) -> "FraudModel":
+        import sys
+
         import joblib
 
-        return joblib.load(directory / "fraud_model.joblib")
+        # Files saved before the project was renamed pickled the whole object under the old
+        # module path "pawsitive.fraud_model"; point that name at this module so they still load.
+        sys.modules.setdefault("pawsitive", sys.modules[__package__])
+        sys.modules.setdefault("pawsitive.fraud_model", sys.modules[__name__])
+        obj = joblib.load(directory / "fraud_model.joblib")
+        if isinstance(obj, FraudModel):
+            return obj
+        return FraudModel(obj["gbm"], obj["iso"], obj["iso_center"], obj["iso_scale"],
+                          obj.get("threshold", POINTS_POLICY.fraud_threshold))
 
 
 def fit_fraud_model(F_train: pd.DataFrame, y_train: np.ndarray, human_mask: np.ndarray,

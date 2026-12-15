@@ -15,14 +15,37 @@
 
 **On Kaggle.** Attach the competition's starter dataset to the notebook. The loader automatically finds any `train.csv` under `/kaggle/input` that has an `AdoptionSpeed` column. If the starter files use different names, set `PAWSITIVE_DATA` to the right path.
 
-**Locally.**
+**Locally.** Install the Kaggle CLI, sign in once, and accept the competition rules on the Kaggle website. Signing in opens a browser window; if you prefer a token, create one at kaggle.com/settings/api and put it in the `KAGGLE_API_TOKEN` variable instead.
 
 ```bash
-pip install kaggle   # then put your API token in ~/.kaggle/kaggle.json
+# macOS / Linux
+python -m pip install kaggle
+python -m kaggle auth login
 bash scripts/get_data.sh
 ```
 
-The script tries the AI Fur Good starter data first. If that fails, it falls back to `train/train.csv` from the original PetFinder.my Adoption Prediction competition (you must have accepted that competition's rules on Kaggle). You can also point `PAWSITIVE_DATA` at any copy of that table.
+```powershell
+# Windows PowerShell
+python -m pip install kaggle
+python -m kaggle auth login
+.\scripts\get_data.ps1
+```
+
+If PowerShell refuses to run the script because "running scripts is disabled", run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in the same window and try again.
+
+Both scripts try the AI Fur Good starter data first. If that fails, they fall back to `train/train.csv` from the original PetFinder.my Adoption Prediction competition (you must have accepted that competition's rules on Kaggle). They extract any zip files into `data/`.
+
+**Using a copy you already have.** Point `PAWSITIVE_DATA` at any copy of the table:
+
+```bash
+# macOS / Linux
+export PAWSITIVE_DATA=/path/to/train.csv
+```
+
+```powershell
+# Windows PowerShell (lasts until you close the window)
+$env:PAWSITIVE_DATA = "C:\path\to\train.csv"
+```
 
 **Offline / CI.** With no data present, the loader uses a clearly labelled synthetic table so that the tests run. Metrics on it are meaningless, and the notebook refuses to continue on synthetic data.
 
@@ -30,7 +53,7 @@ The script tries the AI Fur Good starter data first. If that fails, it falls bac
 
 - The listing table belongs to PetFinder.my and is distributed through Kaggle under its competition rules.
 - Real descriptions can contain rescuers' personal details.
-- The competition forbids scraping or querying the live PetFinder.my site, and Pawsitive does neither.
+- The competition forbids scraping or querying the live PetFinder.my site, and Think Pawsitive does neither.
 
 So the repository ships only trained models and aggregate statistics: breed frequencies and score quantiles. The public demo shows synthetic pets.
 
